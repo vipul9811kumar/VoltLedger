@@ -5,6 +5,13 @@ import { ClerkProvider } from '@clerk/nextjs';
 export const metadata: Metadata = {
   title: 'VoltLedger',
   description: 'Battery intelligence for EVs',
+  icons: {
+    icon: [
+      { url: '/favicon.ico' },
+      { url: '/favicon.svg', type: 'image/svg+xml' },
+    ],
+    apple: '/apple-touch-icon.png',
+  },
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {

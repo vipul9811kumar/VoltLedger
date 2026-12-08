@@ -2153,8 +2153,8 @@
       </select>
     </div>
     <div style="position:absolute;left:-9999px;top:-9999px;height:0;width:0;overflow:hidden;" aria-hidden="true">
-      <label for="f-gotcha">Leave this field empty</label>
-      <input type="text" id="f-gotcha" tabindex="-1" autocomplete="off" />
+      <label for="f-gotcha">Website</label>
+      <input type="text" id="f-gotcha" name="website" tabindex="-1" autocomplete="off" />
     </div>
     <div id="form-error" style="color:#f87171;font-size:.82rem;text-align:center;margin-top:.5rem;display:none"></div>
     <div class="cta-submit-row">
@@ -2396,7 +2396,7 @@
       email:     document.getElementById('f-email').value.trim(),
       company:   document.getElementById('f-company').value.trim(),
       role:      document.getElementById('f-role').value,
-      _gotcha:   document.getElementById('f-gotcha').value,
+      website:   document.getElementById('f-gotcha').value,
     };
 
     function onSuccess() {
@@ -2413,7 +2413,7 @@
 
     // Honeypot: real users never see or fill this field. If it's filled, this
     // is a bot — pretend success without sending the submission anywhere.
-    if (payload._gotcha) {
+    if (payload.website) {
       onSuccess();
       return;
     }
